@@ -1,6 +1,3 @@
-## Welcome to my GitHub! 👋
+## Thanks for checking out my GitHub! 👋
 
 I like building, understanding, and teaching.
-
-## Get In Touch
-Connect with me on LinkedIn and I would be happy to chat more!
